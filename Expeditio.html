@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Awesome/fontawesome-free-7.0.1-web/css/all.css">
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body{
+            background-color: darkblue;
+        }
+        .header{
+            background-color: rgb(123, 7, 231);
+            color: white;
+            padding-bottom: 30px;
+            position: absolute;
+            width: 99%;
+            
+            
+        }
+        .header nav a{
+            text-decoration: none;
+        }
+        nav a{
+            color: white;
+            top: 20px;
+        }
+        .div0{
+        
+            background-color: white;
+        }
+        .div1{
+            border: none;
+            position: relative;
+            margin-top: 10%;
+            background-color: rgb(243, 242, 242);
+            margin-left: 150px;
+            padding-left: 20px;
+            padding-top: 10px;
+        }
+        .flex{
+            display: flex;
+        }
+        .iv{
+            width: 20%;
+            padding: 10px;
+            font-size: 20px;
+            
+        }
+        .nav{
+            width: 70%;
+            padding-top: 35px;
+            font-size: x-large;
+        }
+        .h2{
+            color: white;
+            padding-left: 140px;
+        }
+        .date{
+            display: flex;
+        }
+        .foot{
+            margin-left: 150px;
+            background-color: rgb(239, 242, 245);
+            padding-top: 5px;
+        }
+        .btn{
+            display: block;
+            margin: 0 auto;
+            font-weight: bold;
+            font-size: large;
+            background-color: red;
+            border: none;
+            color: white;
+            border-radius: 4px;
+        } 
+        .btn:hover{
+            background-color: grey;
+        }
+    </style>
+</head>
+<body>
+    <div class="div0">
+     <header class="header">
+        <div class="flex">
+        <h3 class="iv">
+        IVicon
+        </h3>
+        <nav class="nav">
+            <i class="fa fas-office"></i>
+            <a href="#">Dashboard</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <i class="fas fa-envelope"></i>
+            <a href="#">Expedotion</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <i class="fas fa-mail-bulk"></i>
+            <a href="#">Apply Here</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <i class="fa fa-briefcase"></i>
+            <a href="#">Apply Now</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        </nav>
+        </div>
+        <h2 class="h2">Expedition Application</h2>
+       </header><br>
+        <div class="div1">
+            <p>
+            <label for="personal info">YOUR PERSONAL INFO:</label><br>
+            <input type="text" id="personal info" name="personal info"required>
+            </p>
+
+            <p>
+                <label for="full name">Full Name:</label><br>
+                <input type="text" id="full name" name="full name" 
+                placeholder="Enter your full name" required>
+            </p>
+
+            <p>
+                <label for="email address">Email Address:</label><br>
+                <input type="text" id="email address" name="email address" required>
+            </p>
+
+            <p>
+                <div class="date">
+                <label for="date of birth">Date of Birth:</label>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <label for="Sex">Sex:</label></div>
+                <input type="date" id="date of birth" name="date of birth">
+                <input type="radio" id="gender" name="gender">
+                <label for="male">Male</label>
+                <input type="radio" id="gender" name="gender">
+                <label for="female">Female</label>
+            </p>
+
+            <p>
+                <label for="occupation">Occupation:</label><br>
+                <select for="occupation">
+                <option value="0" disabled selected>select</option>
+                <option value="employee">Employee</option>
+                <option value="student">Student</option>
+                <option value="unemploy">Unemploy</option>
+                <option value="other option">Other Option</option>
+                </select>
+            </p>
+          </div>
+            <div class="foot">
+                <p>
+                    <label for="your contact info">YOUR CONTACT INFO:</label><br>
+                    <input type="text" id="your contact info" name="your contact info">
+                </p>
+                <label for="address">Address:</label><br>
+                <input type="text" id="address" name="address">
+            </div><br>
+
+            <button class="btn">Submit</button><br>
+        
+
+    </div>
+</body>
+</html>
